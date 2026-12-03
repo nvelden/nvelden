@@ -1,19 +1,31 @@
 <a href="https://www.nielsvandervelden.com/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v6.svg" />
-  <img src="assets/banner-light-v6.svg" alt="Niels van der Velden · Data Scientist · R / Shiny · Python · Mass Spectrometry · Bermuda · MS/MS spectrum of Glu-fibrinopeptide B" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v7.svg" />
+  <img src="assets/banner-light-v7.svg" alt="Niels van der Velden · Molecular Visualization · Scientific Software · R · Python · JavaScript · Bermuda · MS/MS spectrum of Glu-fibrinopeptide B" width="100%" />
 </picture>
 </a>
 
 ## What I Do
 
-- **Data Science**: end-to-end workflows from raw data to clean analysis, models and reports, mostly in R and Python, with a focus on reproducibility
-- **Shiny & Web Apps**: interactive dashboards and tools, including apps that run entirely in the browser with Shinylive and WebAssembly
-- **Bioinformatics & Mass Spectrometry**: gene cluster visualization, protein structure viewers and peptide identification tooling
+- **Molecular Visualization**: interactive 3D models and animations built from real protein structures, running in the browser (PlayCanvas/WebGL) or rendered in Blender
+- **Bioinformatics Tools**: open-source packages for R, Python and JavaScript, such as geneviewer and NGLVieweR
+- **Data Science & Shiny**: data pipelines, analyses and Shiny apps, including browser-only apps with Shinylive and WebAssembly
 
 ---
 
 ## Featured Projects
+
+**[The Flagellar Motor](https://motor.nielsvandervelden.com)** &nbsp;·&nbsp; `JavaScript` `PlayCanvas` `WebGL`
+
+The bacterial flagellar motor as a working 3D model, built from cryo-EM structures. Guided tours show how it builds itself, how it switches direction and how more stators lock on under load.
+
+<br/>
+
+**[Tertiary](https://museum.nielsvandervelden.com)** &nbsp;·&nbsp; `JavaScript` `PlayCanvas` `WebGL`
+
+A 3D museum of protein sculptures in the browser, each built from a real experimental structure, with a poster on how every protein works.
+
+<br/>
 
 **[geneviewer](https://github.com/nvelden/geneviewer)** &nbsp;·&nbsp; `R` `Python` `JavaScript` `D3`
 
@@ -36,7 +48,7 @@ Composable modern UI blocks for Shiny dashboards, inspired by shadcn/ui. Built o
 ## Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=r,py,js,nextjs,html,css,cloudflare,git&theme=light" />
+  <img src="https://skillicons.dev/icons?i=r,py,js,blender,nextjs,html,css,cloudflare,git&theme=light" />
 </p>
 
 **Data & Science**
@@ -48,6 +60,12 @@ Composable modern UI blocks for Shiny dashboards, inspired by shadcn/ui. Built o
 ![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=flat-square&logo=d3dotjs&logoColor=white)
 ![Mass Spectrometry](https://img.shields.io/badge/Mass%20Spectrometry-2E7D32?style=flat-square&logoColor=white)
 
+**3D & Visualization**
+
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
+![PlayCanvas](https://img.shields.io/badge/PlayCanvas-E05F2C?style=flat-square&logo=playcanvas&logoColor=white)
+![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white)
+
 ---
 
 ## Origin Story
@@ -56,13 +74,13 @@ I started out in the lab. For my PhD at ETH Zürich I studied *Omphalotus oleari
 
 From there I moved to [Molecular Partners](https://www.molecularpartners.com/), a Swiss biotech, where I spent five years as an Expert Scientist in mass spectrometry. I coordinated all of our mass spectrometry projects and built an automated platform to analyse the data, and much of what I've built on the side is related to that work.
 
-Now I consult independently, turning raw lab data into analyses, apps and reports that people can use.
+Now I work independently, turning protein structures into interactive 3D models and animations, and building open-source tools and apps for biological data.
 
 ---
 
 ## Work With Me
 
-I'm available for consulting and freelance projects: mass spectrometry data analysis, R/Shiny and Python apps, automated reporting and data pipelines. Open to collaborations too.
+I'm available for freelance projects and roles in molecular visualization, scientific software and bioinformatics: interactive 3D models and animations of proteins, R and Python packages, Shiny apps and data pipelines. Open to collaborations too.
 
 [![Contact form](https://img.shields.io/badge/Get%20in%20touch-D97706?style=for-the-badge&logo=maildotru&logoColor=white)](https://www.nielsvandervelden.com/contact/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/nielsva)

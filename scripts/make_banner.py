@@ -17,7 +17,7 @@ filename (and the matching paths in README.md) is what makes the change show up.
 import random
 from pathlib import Path
 
-VERSION = "v6"
+VERSION = "v7"
 W, H = 880, 250
 
 PEPTIDE = "EGVNDNEEGFFSAR"
@@ -121,9 +121,9 @@ def render(theme):
         f'<text class="t" x="40" y="88" font-family="{serif}" font-size="40" fill="{t["ink"]}" '
         f'style="animation-delay:.2s">Niels van der Velden</text>',
         f'<text class="t" x="42" y="124" font-family="{serif}" font-size="22" fill="{t["ink"]}" '
-        f'style="animation-delay:.8s">Data Scientist</text>',
+        f'style="animation-delay:.8s">Molecular Visualization</text>',
         f'<text class="t" x="42" y="152" font-family="{mono}" font-size="14" fill="{t["mute"]}" '
-        f'style="animation-delay:1.3s">R / Shiny · Python · Mass Spectrometry</text>',
+        f'style="animation-delay:1.3s">Scientific Software · R · Python · JavaScript</text>',
         f'<text class="t" x="42" y="184" font-family="{mono}" font-size="12.5" fill="{t["mute"]}" '
         f'style="animation-delay:1.8s">Bermuda · nielsvandervelden.com</text>',
         "</svg>",
